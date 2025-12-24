@@ -1,0 +1,742 @@
+{
+  "HomePage": {
+    "hero": {
+      "subtitle": "<span>Launch!</span> Digital Solutions with Security and Innovation",
+      "title": "We Design the Future of Technology with Confidence",
+      "content": "Welcome to the world of ENS, where creativity transforms into technology that makes a difference.\nAt ENS, we develop software and design websites with high professionalism.\nWe turn your ideas into innovative digital solutions that keep pace with the future.",
+      "btn1": "Get Started",
+      "btn2": "Learn More",
+      "customers": "Reviews",
+      "rating": "Rating"
+    },
+    "about": {
+      "subtitle": "Advanced Technologies",
+      "title": "We Help You Develop Your Business",
+      "content": "At ENS Software, we believe that technology is the key to opening new horizons for your growth. We specialize in innovative web software, where we design and develop powerful and attractive digital platforms that ensure you have an effective and interactive online presence",
+      "feature1": "Integrated Digital Solutions",
+      "feature2": "From Web to Management",
+      "feature3": "Digital Security and Effective Management",
+      "btn": "Discover More"
+    },
+    "choose": {
+      "subtitle": "Web Applications",
+      "title": "Real Estate, Educational, and News Web Solutions",
+      "content": "We unleash your digital potential with comprehensive web applications for the real estate sector, enabling effective property management and display while attracting customers through a seamless user experience. We also provide advanced solutions for news platforms, designed to handle high traffic and deliver content with exceptional speed and interactive interfaces.\nOur work extends beyond that to developing integrated school applications that facilitate academic administration and communication between staff, students, and parents. Every application we develop is based on the principles of security, speed, and continuity",
+      "feature1": "Superior Performance and Speed",
+      "feature2": "Robust and Scalable Backend Infrastructure",
+      "feature3": "Easy Management and Complete Control",
+      "feature4": "Full Multi-language Support (Arabic and English)",
+      "btn": "Explore Our Applications"
+    },
+    "cta": {
+      "subtitle": "Our Application",
+      "title": "Start Your Free Trial Today!",
+      "content": "Customers can request a free one-week trial period for any of our web applications.\nWhether it's the news script, real estate script, or any of our other applications, you can try all features without any commitment.\nThrough this period, we aim to enable you to evaluate the application's performance and suitability for your needs before official subscription."
+    }
+  },
+  "HowWork": {
+    "SubTitle": "Our Services",
+    "Title": "Advanced Services with Latest Technologies",
+    "steps": [
+      {
+        "step": "Website and Email Hosting",
+        "title": "Security | Speed | Continuity",
+        "text": "Ensuring the security of your data and continuous operation of your site 24/7"
+      },
+      {
+        "step": "Application Programming and Design",
+        "title": "Creativity | Performance | Interaction",
+        "text": "Combining visual creativity with strong performance to deliver a smooth and distinctive interaction experience"
+      },
+      {
+        "step": "Networks and Security Solutions",
+        "title": "Connectivity | Protection | Maintenance",
+        "text": "Ensuring effective data connectivity, providing maximum protection for systems and networks"
+      }
+    ]
+  },
+  "Feature1": {
+    "SubTitle": "E-Commerce Application",
+    "Title": "Launch Your Business Towards New Markets",
+    "features": [
+      {
+        "title": "High Performance and Instant Response",
+        "content": "Real-time processing without slowdown even with a large number of products"
+      },
+      {
+        "title": "Strong and Secure Database",
+        "content": "Relying on SQL Server ensures accurate data preservation"
+      },
+      {
+        "title": "Real-time Synchronization Between Branches",
+        "content": "Can link multiple branches and synchronize sales and inventory"
+      },
+      {
+        "title": "Smart Inventory Management",
+        "content": "The system tracks product quantities, alerts for low stock"
+      },
+      {
+        "title": "Data Security and Protection",
+        "content": "Permission system and encryption maintain customer data and payments"
+      },
+      {
+        "title": "Analytical Dashboard",
+        "content": "Provides daily and monthly sales reports, profit analysis, and best-selling products"
+      }
+    ]
+  },
+  "Feature12": {
+    "SubTitle": "Digital Menu",
+    "Title": "Complete Visual Identity for Restaurants and Commercial Activities",
+    "features": [
+      {
+        "title": "Easy Access",
+        "content": "Scanning the code opens the menu instantly without downloading apps"
+      },
+      {
+        "title": "Instant Content Update",
+        "content": "Modify prices and items anytime without reprinting"
+      },
+      {
+        "title": "Cost Reduction",
+        "content": "Eliminate paper menus and printing costs"
+      },
+      {
+        "title": "Faster Service",
+        "content": "Customers choose faster and waiting time decreases"
+      },
+      {
+        "title": "Compatible with All Devices",
+        "content": "Works on all phones and operating systems"
+      },
+      {
+        "title": "Modern and Professional Appearance",
+        "content": "Reflects a modern image for the restaurant or cafe"
+      }
+    ]
+  },
+  "Counter1": {
+    "counters": [
+      { "text": "Clients Rely on Us" },
+      { "text": "Advanced Electronic Applications" },
+      { "text": "System and Network Protection" },
+      { "text": "Uptime Without Interruption" }
+    ]
+  },
+  "FaqSection": {
+    "subtitle": "Frequently Asked Questions",
+    "title": "Most Common Questions",
+    "description": "We present the most frequently asked questions about our services in hosting, software, design, and security solutions for companies. This section helps you easily understand our services and get quick answers to various inquiries",
+    "faqItems": [
+      {
+        "question": "What hosting plans do you provide and can they be upgraded later?",
+        "answer": "We offer various hosting plans suitable for small, medium, and large enterprises, and you can easily upgrade the plan without service interruption."
+      },
+      {
+        "question": "Do you provide complete website design with an easy control panel?",
+        "answer": "Yes, we design professional responsive websites for all devices, with an easy-to-use management panel that allows content modification and page management without any technical expertise."
+      },
+      {
+        "question": "What type of security solutions do you provide for companies?",
+        "answer": "We provide advanced protection including firewalls, threat detection, server monitoring, encrypted backups, and network security to ensure the highest level of security."
+      },
+      {
+        "question": "Can your software systems integrate with existing company systems?",
+        "answer": "Certainly, we connect our systems with any existing internal system or database, with full support for modifications and development according to the company's needs."
+      }
+    ]
+  },
+  "Footer": {
+    "description": "ENS Web Technologies Company provides integrated solutions in web software development and creating high-quality digital platforms.\nWe offer fast and secure website hosting.\nWe also provide advanced security solutions to protect company data and secure their systems from various threats.",
+    "appStore": "App Store",
+    "playStore": "Play Store",
+    "pagesTitle": "Pages",
+    "utilityTitle": "Help Pages",
+    "home": "Home",
+    "about": "About Us",
+    "integrations": "Integrations",
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact Us",
+    "blog": "Blog",
+    "projectDetails": "Project Details",
+    "team": "Our Team",
+    "addressTitle": "Contact Us Now",
+    "readyTitle": "Always at Your Service",
+    "readyText": "You can now contact us via email or phone at",
+    "copyright": "Copyright © ENS All Rights Reserved"
+  },
+  "Blog1": {
+    "subtitle": "Blog",
+    "title": "Important Articles",
+    "workplace": "Shared Hosting",
+    "byAdmin": "By ENS",
+    "services": "How to Choose the Right Hosting Plan for Your Company to Ensure Higher Performance and Stability?",
+    "date": "September 30, 2025",
+    "coding": "Programming",
+    "checklist": "The Role of Integrated Network Systems in Improving Productivity and Facilitating Technical Infrastructure Management",
+    "technology": "Cybersecurity Services",
+    "help": "The Importance of Modern Security Solutions in Protecting Company Data and Preventing Cyber Attacks"
+  },
+  "TestimonialSection": {
+    "subtitle": "Customer Reviews",
+    "title": "What Our Customers Say?",
+    "items": [
+      {
+        "img": "/assets/images/testimonial/test1.png",
+        "title": "Nour El Din",
+        "subTitle": "Retail Chain",
+        "desc": "The network setup service was excellent, all devices are efficiently connected, and information security is at the highest level"
+      },
+      {
+        "img": "/assets/images/testimonial/test2.png",
+        "title": "Al-Thawra",
+        "subTitle": "Restaurant Chain",
+        "desc": "Cooperation with your team was smooth and professional, from website development to creating internal networks"
+      },
+      {
+        "img": "/assets/images/testimonial/test3.png",
+        "title": "Laborex Pharma",
+        "subTitle": "Pharmaceutical Company",
+        "desc": "Your company provided us with a wonderful experience in establishing network systems within our company"
+      }
+    ]
+  },
+  "FeatureSection2": {
+    "subtitle": "Our Features",
+    "title": "Our Features Will Help Develop Your Business",
+    "description": "There are many forms of Lorem Ipsum texts, but most have been subjected to modifications or random words.",
+    "button": "Start Collaboration",
+    "today": "Today",
+    "time": "07:02 AM",
+    "features": [
+      {
+        "title": "Software Development",
+        "subtitle": "User Experience Research"
+      },
+      {
+        "title": "Data and Analytics Design",
+        "subtitle": "User Experience Research"
+      },
+      {
+        "title": "Custom Support",
+        "subtitle": "User Experience Research"
+      }
+    ]
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "pages": "Pages",
+    "project": "Projects",
+    "homeVersion1": "Home Version 1",
+    "homeVersion2": "Home Version 2",
+    "homeVersion3": "Home Version 3",
+    "aboutUs": "About Us",
+    "ourTeam": "Our Team",
+    "teamDetails": "Team Details",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "project1": "Project 1",
+    "project2": "Project 2",
+    "projectDetails": "Project Details",
+    "serviceDetails": "Service Details",
+    "blogWithSidebar": "Blog with Sidebar",
+    "blogLeftSidebar": "Blog with Left Sidebar",
+    "blogDetails": "Blog Details"
+  },
+  "languages": {
+    "en": "English",
+    "ar": "العربية",
+    "switchLanguage": "Language"
+  },
+  "hero": {
+    "title": "We Provide the Best Technical Solutions",
+    "subtitle": "We specialize in developing applications and websites with the latest technologies",
+    "button": "Get Started"
+  },
+  "common": {
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us",
+    "viewAll": "View All",
+    "search": "Search..."
+  },
+  "ServiceDetails_AppDesign": {
+    "mainTitle": "Creative App Design for Modern Business",
+    "mainImageAlt": "App Design Image",
+    "thumbAlt1": "App Design Service Image 1",
+    "thumbAlt2": "App Design Service Image 2",
+    "creative": "Design",
+    "branding": "User Experience",
+    "analytics": "User Testing",
+    "audience": "Mobile Users",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "At ENS, we provide professional mobile app UI design services that focus on visual appeal and ease of use simultaneously. We ensure modern, harmonious interface designs that reflect brand identity and provide a seamless user experience on Android and iOS systems. Our work begins with studying user behavior and analyzing the usage journey within the app, then designing screens, colors, icons, and fonts in a way that ensures content clarity and fast interaction with all app elements.",
+    "overviewText2": "At ENS, we rely on the latest mobile interface design standards with attention to fine details such as animations, color gradients, and different interaction states, giving the app a professional and distinctive character. We also ensure design compatibility with various screen sizes and resolutions, delivering design files ready for programming implementation.",
+    "benefitsTitle": "Why Choose Our App Design Service",
+    "benefit1": "Modern and smooth interfaces",
+    "benefit2": "Simple and clear user experience",
+    "benefit3": "Responsive designs for all devices",
+    "benefit4": "Fast implementation and flexible modifications",
+    "benefit5": "Unique creative touches",
+    "benefit6": "Continuous design support",
+    "brandingDesign": "User Experience",
+    "business": "Creativity",
+    "text1": "At ENS, we pay great attention to user experience (UX) within mobile applications, working to simplify usage steps and reduce complexity to ensure users reach their goals easily and quickly. We test interfaces and improve them based on actual user behavior, helping to increase interaction rates and reduce app abandonment.",
+    "text2": "ENS works integrally with programming teams to ensure precise implementation of the design without losing visual or functional details. We document interface elements and standardize design patterns to ensure scalability and future development, giving your app a stable professional appearance that supports your project's long-term growth."
+  },
+  "ServiceDetails_GameDesign": {
+    "mainTitle": "Innovative Game Design Solutions",
+    "mainImageAlt": "Game Design Image",
+    "thumbAlt1": "Game Design Service Image 1",
+    "thumbAlt2": "Game Design Service Image 2",
+    "creative": "Creativity",
+    "branding": "Story",
+    "analytics": "Gameplay Balance",
+    "audience": "Gamers",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "At ENS, we provide professional electronic and mobile game design and programming services that combine creativity, technology, and an enjoyable gaming experience. We develop 2D and 3D games suitable for various platforms such as Android, iOS, and computers, focusing on smooth performance, attractive graphics, and easy controls. We start each project by studying the idea and analyzing the target audience, then designing the game design and interfaces, leading to complete programming and implementation.",
+    "overviewText2": "At ENS, we care about building interactive games that motivate users to continue, through balanced gameplay systems, well-thought-out levels, and high-quality audio and visual effects. We also provide integrated solutions including points and levels systems development, in-app purchases, ads, server connectivity, and control panels for content and updates management, using the latest development technologies to ensure stability, high performance, and support for various devices.",
+    "benefitsTitle": "Game Design Service Features",
+    "benefit1": "Creative and distinctive game ideas",
+    "benefit2": "High-quality graphics and sound",
+    "benefit3": "Smooth and responsive gameplay experience",
+    "benefit4": "Balanced level design",
+    "benefit5": "Player-focused user interface",
+    "benefit6": "Post-launch support and updates",
+    "brandingDesign": "Game Design and Art",
+    "business": "Development",
+    "text1": "ENS provides the ability to design and develop web games using modern technologies like Unity and Construct 3, allowing games to run directly through the browser without needing to download or install. We rely on Unity to develop advanced web games with high graphics and strong performance through WebGL, while we use Construct 3 to create light and fast games ideal for marketing campaigns and interactive advertising games. We focus on game compatibility with all browsers and devices, ensuring fast loading and smooth gameplay experience.",
+    "text2": "Web games developed by ENS enable companies to reach a wider audience, whether for entertainment, educational, or marketing purposes, with the ability to connect the game with external systems such as databases, points systems, and control panels. We turn ideas into interactive web games that can be shared and spread, serving as a powerful tool to enhance engagement and build an innovative digital experience within the modern web environment."
+  },
+  "ServiceDetails_VideoDesign": {
+    "mainTitle": "Professional Video Design and Editing Services",
+    "mainImageAlt": "Video Design Image",
+    "thumbAlt1": "Video Design Service Image 1",
+    "thumbAlt2": "Video Design Service Image 2",
+    "creative": "Creativity",
+    "branding": "Brand Identity",
+    "analytics": "Engagement",
+    "audience": "Viewers",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "At ENS, we provide professional advertising and marketing video design and editing services that focus on delivering the message impactfully and attractively within seconds. We work on transforming ideas and products into powerful visual stories through scriptwriting, scene selection, and coordinating visual rhythm to suit brand identity and target audience. We care about image quality, colors, and visual effects to ensure a video that reflects your brand's professionalism and captures the viewer's attention from the first moment.",
+    "overviewText2": "At ENS, we rely on the latest editing and visual and audio effects technologies to produce videos suitable for various platforms such as social media, digital advertising, and websites. We also consider different video sizes and requirements for each platform to ensure optimal performance and reach. We deliver visual content that achieves engagement.",
+    "benefitsTitle": "Video Design Service Features",
+    "benefit1": "High cinematic visual quality",
+    "benefit2": "Storytelling and creative direction",
+    "benefit3": "Brand-focused production",
+    "benefit4": "Compatible with all platforms",
+    "benefit5": "Fast delivery with modification options",
+    "benefit6": "Professional motion and sound design",
+    "brandingDesign": "Visual Identity",
+    "business": "Production",
+    "text1": "At ENS, we ensure all our videos are well-thought-out in terms of message and timing, focusing on capturing viewer attention in the first seconds and increasing viewing duration. We work on choosing the appropriate presentation style for each brand to ensure the idea reaches clearly and achieves maximum visual impact.",
+    "text2": "ENS provides flexible, scalable video solutions, whether for short advertising campaigns or long-term marketing content. We commit to delivering ready-to-publish work while maintaining the highest quality standards, helping you enhance your digital presence and build a strong professional image for your brand."
+  },
+  "ServiceDetails_WepDesign": {
+    "mainTitle": "Creative Solutions for Responsive Website Design",
+    "mainImageAlt": "Website Design Image",
+    "thumbAlt1": "Website Design Service Image 1",
+    "thumbAlt2": "Website Design Service Image 2",
+    "creative": "Creativity",
+    "branding": "Brand Identity",
+    "analytics": "Performance",
+    "audience": "Users",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "At ENS for website design, we ensure we provide innovative design solutions that combine beauty and function, to meet our clients' needs and enhance their digital presence. We design websites that professionally reflect brand identity, focusing on user experience to ensure easy browsing and quick, effective access to information. Our design is not limited to appearance only but aims to convert visitors into actual customers and support sustainable business growth.",
+    "overviewText2": "ENS relies on the latest website design technologies such as HTML, CSS, JavaScript, and advanced content management systems to ensure website flexibility and easy updates, integrating interactive tools such as forms, maps, and electronic payment services as needed.",
+    "benefitsTitle": "Website Design Service Features",
+    "benefit1": "Modern and user-friendly design",
+    "benefit2": "Responsive to all devices",
+    "benefit3": "Optimized for speed and search engines",
+    "benefit4": "Consistent design with brand identity",
+    "benefit5": "Easy content management",
+    "benefit6": "Continuous support and maintenance",
+    "brandingDesign": "Website Interface Design",
+    "business": "Development",
+    "text1": "At ENS, we provide professional website design services that combine visual creativity and high performance, ensuring modern interfaces compatible with all devices and easy to use, focusing on user experience and search engine optimization. We work on designing websites that accurately reflect your brand identity and help you attract customers and convert visitors into actual customers, ensuring speed, security, and stability to support your business growth and strongly enhance your digital presence.",
+    "text2": "From planning to implementation, we ensure a smooth and enjoyable user experience for every visitor."
+  },
+  "ServiceDetails_AppDevelopment": {
+    "mainTitle": "Innovative and Scalable App Development Solutions",
+    "mainImageAlt": "App Development Image",
+    "thumbAlt1": "App Development Service Image 1",
+    "thumbAlt2": "App Development Service Image 2",
+    "creative": "Innovation",
+    "branding": "Brand Growth",
+    "analytics": "Performance",
+    "audience": "Users",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "ENS provides highly professional application programming services that meet the needs of various companies and commercial activities. We develop mobile and web applications characterized by high performance, stability, and ease of use, ensuring compatibility with Android and iOS systems and the latest development standards. Our work begins with requirements analysis and user experience study, then designing the software architecture and implementing technical solutions that ensure application efficiency and scalability.",
+    "overviewText2": "ENS relies on the latest programming languages and technologies to build secure and strong applications, supporting integration with servers, databases, and third-party services. We also provide comprehensive testing, continuous improvements, and post-launch technical support to ensure performance continuity and application development with your business growth. Our goal is to turn your idea into a successful application that achieves real value and enhances your digital presence.",
+    "benefitsTitle": "App Development Service Features",
+    "benefit1": "Fully customized applications",
+    "benefit2": "High performance and scalability",
+    "benefit3": "Smooth user experience",
+    "benefit4": "Integration with modern APIs",
+    "benefit5": "Multi-platform compatibility",
+    "benefit6": "Continuous support and updates",
+    "brandingDesign": "App User Interface Design",
+    "business": "Development",
+    "text1": "ENS pays special attention to scalability and long-term performance in application programming, building flexible systems that handle increased user numbers and future feature integration without affecting stability. We ensure applying best practices in software engineering to guarantee response speed and reduce resource consumption.",
+    "text2": "ENS also works closely with clients at all project stages to ensure achieving the required vision accurately. We rely on Agile development methodologies that allow continuous updating and reviewing results step by step, giving you an advanced application that can be continuously updated and improved according to market requirements."
+  },
+  "ServiceDetails_GameDevelopment": {
+    "mainTitle": "Creative and Immersive Game Development Solutions",
+    "mainImageAlt": "Game Development Image",
+    "thumbAlt1": "Game Development Service Image 1",
+    "thumbAlt2": "Game Development Service Image 2",
+    "creative": "Creativity",
+    "branding": "Engagement",
+    "analytics": "Performance",
+    "audience": "Gamers",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "ENS provides highly professional game programming services that combine technical performance and creativity in execution. We develop 2D and 3D games for various platforms, including mobile, web, and computers, focusing on game stability, response speed, and smooth gameplay experience. Our work begins with idea analysis and project requirements, then building game logic and internal systems that ensure an enjoyable and balanced user experience.",
+    "overviewText2": "ENS relies on the latest game development engines and technologies to ensure high quality and scalability, supporting save systems, levels, artificial intelligence, and integration with servers and external services. Our goal is to turn your ideas into games capable of success and spread, whether entertainment, educational, or commercial games, providing technical solutions that ensure continuity and high long-term performance.",
+    "benefitsTitle": "Game Development Service Features",
+    "benefit1": "High-quality 2D and 3D graphics",
+    "benefit2": "Exciting and engaging gameplay experience",
+    "benefit3": "Cross-platform and system compatibility",
+    "benefit4": "Optimized performance and fast loading",
+    "benefit5": "Creative story and design",
+    "benefit6": "Post-launch updates and support",
+    "brandingDesign": "Game Design and User Experience",
+    "business": "Development",
+    "text1": "ENS pays great attention to player experience at all stages of game development, from gameplay balance to performance optimization on various devices. We ensure thorough game testing, error handling, and response improvement to ensure a stable and enjoyable gameplay experience that enhances user satisfaction and increases retention and spread rates.",
+    "text2": "With ENS, you get a technical partner who understands the gaming market and its requirements, working to support your project from idea to launch and beyond. We provide continuous updates, future improvements, and technical support that ensures your game's long-term success, giving you the ability to develop and expand confidently in the growing gaming market."
+  },
+  "ServiceDetails_WebDevelopment": {
+    "mainTitle": "Modern and High-Performance Website Development Solutions",
+    "mainImageAlt": "Web Development Image",
+    "thumbAlt1": "Web Development Service Image 1",
+    "thumbAlt2": "Web Development Service Image 2",
+    "creative": "Creativity",
+    "branding": "Scalability",
+    "analytics": "Security",
+    "audience": "Users",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "ENS provides modern web application programming services using React and Next.js to build fast, interactive, and scalable user interfaces. We focus on improving performance and user experience through advanced rendering techniques, fast loading, and search engine optimization (SEO) support via modern Next.js architecture. Our work begins with requirements analysis and frontend application structure design, then developing flexible interfaces that work efficiently on various devices and browsers.",
+    "overviewText2": "ENS relies on Node.js in backend development with full integration with SQL Server databases for efficient and secure data management. We ensure building strong APIs, professionally organizing data, and applying the highest security and performance standards. Our solutions are designed to support complex commercial systems, dashboards, and highly reliable applications, ensuring long-term scalability and maintenance in line with your digital business growth.",
+    "benefitsTitle": "Web Development Service Features",
+    "benefit1": "Clean and optimized code",
+    "benefit2": "Responsive design for all devices",
+    "benefit3": "SEO-friendly structure",
+    "benefit4": "High loading speed",
+    "benefit5": "Secure hosting and maintenance",
+    "benefit6": "Custom integrations and APIs",
+    "brandingDesign": "Frontend and Backend",
+    "business": "Performance",
+    "text1": "ENS ensures applying best software engineering practices at all stages of web application development, including code organization, ease of maintenance, and continuous testing to ensure the highest level of quality and stability. We work on building flexible solutions that can be easily developed and updated as business requirements change, while maintaining high performance and excellent user experience.",
+    "text2": "With ENS, you get a technical partner who supports you after launch through follow-up, continuous improvements, and new feature development in line with your business growth. Our goal is to deliver strong and secure web applications that help you achieve your digital goals and build a sustainable long-term digital presence."
+  },
+  "ServiceDetails_CallCenter": {
+    "mainTitle": "Professional and Reliable Call Center Solutions",
+    "mainImageAlt": "Call Center Image",
+    "thumbAlt1": "Call Center Service Image 1",
+    "thumbAlt2": "Call Center Service Image 2",
+    "creative": "Communication",
+    "branding": "Support",
+    "analytics": "Efficiency",
+    "audience": "Customers",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "ENS provides miniature and integrated data center establishment services that meet the needs of companies, restaurants, cafes, and various commercial activities. We work on designing and implementing reliable technical infrastructure including servers, networks, storage, and backup systems, ensuring system stability and fast data access. Our solutions are designed to support point of sale (POS) systems, management systems, internal applications, and digital services with scalability according to activity growth.",
+    "overviewText2": "ENS relies on the highest standards of security and continuity in establishing data centers, through power security, access control, monitoring systems, and failure protection. We also provide technical support and continuous management to ensure data center operation efficiently 24/7, helping commercial activities focus on their core business confidently, reducing technical risks and ensuring uninterrupted service continuity.",
+    "benefitsTitle": "Call Center Service Features",
+    "benefit1": "24/7 available customer support",
+    "benefit2": "Trained and experienced team",
+    "benefit3": "Multi-language communication support",
+    "benefit4": "Advanced call management systems",
+    "benefit5": "Real-time monitoring and reporting",
+    "benefit6": "Improving customer satisfaction and increasing loyalty",
+    "brandingDesign": "Customer Experience",
+    "business": "Communication",
+    "text1": "ENS provides flexible data center solutions that can be customized according to each commercial activity's nature, whether a company, restaurant, cafe, or multi-location branch. We consider ease of management and reducing operational costs while maintaining high performance in design, giving you a stable technical environment that supports daily operations without complexity.",
+    "text2": "ENS also commits to providing comprehensive technical consultations before, during, and after implementation, to ensure choosing appropriate long-term solutions. We aim to build reliable data centers that help you grow confidently, protect your technical investments, and provide a strong foundation for digital transformation within your commercial activity."
+  },
+  "ServiceDetails_ITHelpDesk": {
+    "mainTitle": "Comprehensive IT Support and Help Desk Solutions",
+    "mainImageAlt": "IT Support Image",
+    "thumbAlt1": "IT Support Service Image 1",
+    "thumbAlt2": "IT Support Service Image 2",
+    "creative": "Assistance",
+    "branding": "Technology",
+    "analytics": "Efficiency",
+    "audience": "Users",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "ENS provides highly professional integrated technical support services and internal network (LAN) creation suitable for various company and organization sizes. We design and implement network infrastructure ensuring stability, speed, and easy future expansion, with internal server setup and permission and backup management to ensure work continuity and data protection. Our team works to provide practical solutions that reduce failures and increase performance efficiency within the work environment.",
+    "overviewText2": "ENS also provides advanced solutions in protection and monitoring systems including network security, access control, and camera surveillance system installation according to the highest security standards. We ensure integrating protection systems with internal networks to ensure effective monitoring and prevent intrusions.",
+    "benefitsTitle": "IT Support Service Features",
+    "benefit1": "24/7 available technical assistance",
+    "benefit2": "Quick problem resolution",
+    "benefit3": "Team of expert engineers and technicians",
+    "benefit4": "Remote or on-site support options",
+    "benefit5": "Detailed reporting and performance tracking",
+    "benefit6": "Improving system stability and increasing productivity",
+    "brandingDesign": "System Maintenance",
+    "business": "Technical Support",
+    "text1": "ENS relies on a specialized technical support team with practical experience in dealing with various work environments and technical infrastructures, ensuring quick diagnosis and accurate solutions. We work to provide customized support according to each client's needs, whether in emergency cases or daily follow-up, committing to the highest quality standards and immediate response to reduce any impact on work flow.",
+    "text2": "ENS also focuses on the proactive aspect of technical support through continuous systems and networks monitoring, detecting problems before they occur. This approach helps improve overall performance, raise system efficiency, and reduce long-term operational costs, ensuring a stable and secure technical environment that supports your business growth confidently."
+  },
+  "ServiceDetails_Security": {
+    "mainTitle": "Advanced Cybersecurity and Data Protection Solutions",
+    "mainImageAlt": "Cybersecurity Image",
+    "thumbAlt1": "Cybersecurity Service Image 1",
+    "thumbAlt2": "Cybersecurity Service Image 2",
+    "creative": "Protection",
+    "branding": "Security",
+    "analytics": "Monitoring",
+    "audience": "Organizations",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "ENS provides cybersecurity solutions designed to protect servers and systems from digital threats and increasing cyber attacks. We work on securing technical infrastructure through applying the latest protection technologies, such as firewalls, intrusion detection and prevention systems, and data encryption, to ensure information confidentiality and protection from unauthorized access. Our solutions are built according to best global practices for securing sensitive systems and ensuring uninterrupted work continuity.",
+    "overviewText2": "ENS relies on a comprehensive security approach including continuous monitoring, periodic updates, and vulnerability testing to ensure the highest levels of server and system protection. We also provide security consultations and specialized technical support to help companies and commercial activities reduce cyber risks and respond quickly to any potential threat. Our goal is to build a secure and reliable digital environment that protects your technical assets and supports your business growth confidently.",
+    "benefitsTitle": "Cybersecurity Service Features",
+    "benefit1": "Advanced threat detection and prevention",
+    "benefit2": "Real-time monitoring and response",
+    "benefit3": "Comprehensive data protection",
+    "benefit4": "Regular security audits and assessments",
+    "benefit5": "Compliance with international security standards",
+    "benefit6": "Reducing downtime and potential risks",
+    "brandingDesign": "Network Security",
+    "business": "Data Protection",
+    "text1": "ENS commits to applying the best international standards in cybersecurity to ensure protection of vital systems and sensitive data from any future threats. We work on building multiple security layers that reduce intrusion opportunities and ensure operational continuity, with designing flexible solutions that align with evolving digital threats and changing business needs.",
+    "text2": "With ENS, cybersecurity is not limited to protection only, but extends to include planning, awareness, and quick response to security incidents. Our goal is to give our clients peace of mind through a secure and stable technical environment, enabling them to focus on their business growth confidently without worrying about cyber risks."
+  },
+  "ServiceDetails_VPN": {
+    "mainTitle": "Secure and High-Performance VPN Solutions",
+    "mainImageAlt": "VPN Service Image",
+    "thumbAlt1": "VPN Service Image 1",
+    "thumbAlt2": "VPN Service Image 2",
+    "creative": "Security",
+    "branding": "Connectivity",
+    "analytics": "Privacy",
+    "audience": "Businesses",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "ENS provides secure and high-performance VPN solutions that enable companies and remote work teams to securely access internal networks and sensitive systems from anywhere. We design and implement custom VPN networks using the latest encryption protocols, ensuring data protection and communication confidentiality while maintaining connection speed and stability. Our solutions are designed to suit various business sizes and easily integrate with existing infrastructure.",
+    "overviewText2": "ENS relies on advanced technical expertise to ensure stable and reliable VPN network performance, with access permission management and complete control over users and devices. We provide continuous monitoring and technical support to ensure the highest levels of security and performance, helping to reduce cyber risks and enabling your business to operate efficiently and confidently in a secure digital environment.",
+    "benefitsTitle": "VPN Service Features",
+    "benefit1": "Complete data encryption and protection",
+    "benefit2": "Private and anonymous browsing",
+    "benefit3": "High-speed and stable performance",
+    "benefit4": "Secure access to internal systems",
+    "benefit5": "Support for all systems (Windows, Mac, iOS, Android)",
+    "benefit6": "Technical support and continuous monitoring",
+    "brandingDesign": "Network Security",
+    "business": "Private Access",
+    "text1": "ENS provides flexible scalable VPN solutions that support your business growth and work team expansion without needing radical infrastructure changes. Whether managing multiple branches or a geographically distributed work team, we ensure secure and stable connection that links all parties efficiently while maintaining the highest privacy and security standards.",
+    "text2": "ENS also commits to providing customized technical consultations to choose the best VPN solutions suitable for your business nature, with professional implementation and continuous post-delivery follow-up. Our goal is to enable your organization to work confidently in a protected digital environment, reduce security risks, and maximize modern secure communication technologies."
+  },
+  "ServiceDetails_NewsProject": {
+    "mainTitle": "Smart and Innovative Solutions for News Projects",
+    "mainImageAlt": "News App Image",
+    "thumbAlt1": "News App Image 1",
+    "thumbAlt2": "News App Image 2",
+    "creative": "Innovation",
+    "branding": "Media",
+    "analytics": "Engagement",
+    "audience": "Publishers and Agencies",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "Our news projects service provides modern, scalable, and high-performance platforms for digital journalism, e-magazines, and media networks.",
+    "overviewText2": "We create custom solutions that combine attractive design with seamless content management and powerful analytics to help you reach a wider audience.",
+    "benefitsTitle": "News Projects Service Features",
+    "benefit1": "Custom and easy-to-use content management system",
+    "benefit2": "Fast performance and SEO optimized",
+    "benefit3": "Multi-language and category support",
+    "benefit4": "Real-time updates and breaking news features",
+    "benefit5": "Social media and newsletter integration",
+    "benefit6": "Responsive design for all devices",
+    "brandingDesign": "Modern Media Design",
+    "business": "Digital Publishing",
+    "text1": "We help media organizations create professional, user-friendly, data-driven platforms that increase reader engagement.",
+    "text2": "Whether a small magazine or large news portal, our solutions ensure smooth performance, elegant design, and complete editorial content control."
+  },
+  "ServiceDetails_RealEstateProject": {
+    "mainTitle": "Smart Digital Solutions for Real Estate Projects",
+    "mainImageAlt": "Real Estate App Image",
+    "thumbAlt1": "Real Estate App Image 1",
+    "thumbAlt2": "Real Estate App Image 2",
+    "creative": "Innovation",
+    "branding": "Real Estate",
+    "analytics": "Leads",
+    "audience": "Developers and Real Estate Agents",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "Our real estate projects service provides custom websites and digital platforms for real estate developers, agents, and real estate companies to professionally showcase their projects.",
+    "overviewText2": "We create high-performance platforms that highlight properties through interactive maps, dynamic listings, and integrated booking systems to attract serious clients.",
+    "benefitsTitle": "Real Estate Projects Service Features",
+    "benefit1": "Dynamic property listings with advanced search filters",
+    "benefit2": "Interactive maps and location-based search",
+    "benefit3": "CRM integration",
+    "benefit4": "High-quality images and 3D presentations",
+    "benefit5": "SEO optimization and fast performance",
+    "benefit6": "Responsive design for all devices",
+    "brandingDesign": "Professional Real Estate Identity",
+    "business": "Real Estate",
+    "text1": "We help real estate brands build a strong digital identity and reach customers through innovative and well-organized platforms.",
+    "text2": "From luxury projects to commercial listings, we ensure your properties appear at their best and achieve real engagement."
+  },
+  "ServiceDetails_StoreProject": {
+    "mainTitle": "Professional E-Commerce Store Development",
+    "mainImageAlt": "E-Commerce Store Image",
+    "thumbAlt1": "E-Commerce Store Image 1",
+    "thumbAlt2": "E-Commerce Store Image 2",
+    "creative": "E-Commerce",
+    "branding": "Online Stores",
+    "analytics": "Sales Analysis",
+    "audience": "Companies and Stores",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "The store projects service focuses on creating high-performance e-commerce stores that convert visitors into loyal customers. We design and develop integrated e-commerce systems that suit your brand identity and business goals.",
+    "overviewText2": "From UI/UX design to payment system integration and product management, we ensure your store is fast, secure, and easy to manage on all devices.",
+    "benefitsTitle": "E-Commerce Store Service Features",
+    "benefit1": "Modern and responsive design for all devices",
+    "benefit2": "Integration with secure payment gateways",
+    "benefit3": "Advanced product search and filter systems",
+    "benefit4": "Easy inventory and order management",
+    "benefit5": "SEO optimization for better results",
+    "benefit6": "Custom dashboards and analytics",
+    "brandingDesign": "Store Identity",
+    "business": "E-Commerce",
+    "text1": "We help companies launch e-commerce stores that provide a seamless shopping experience, excellent performance, and strong brand identity.",
+    "text2": "Whether a startup or large store, our scalable solutions are designed to grow your business and increase online sales."
+  },
+  "ServiceDetails_DistributorHosting": {
+    "mainTitle": "Reliable Distributor Hosting Solutions",
+    "mainImageAlt": "Distributor Hosting Image",
+    "thumbAlt1": "Distributor Hosting Service Image 1",
+    "thumbAlt2": "Distributor Hosting Service Image 2",
+    "creative": "Reseller Hosting",
+    "branding": "Server Management",
+    "analytics": "Performance Monitoring",
+    "audience": "Agencies and Hosting Providers",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "Linux distributor hosting on ENS servers gives you the ability to efficiently manage multiple websites and client accounts with high performance and stable operation. Servers support all PHP, Laravel, WordPress applications, as well as Node.js and Next.js, making them ideal for developers and companies wanting to provide integrated hosting services. The service includes advanced control tools for file and database management, with periodic backup system that continuously maintains your clients' data. Free SSL certificates ensure transaction and information security, and technical support team is available 24/7 to quickly and effectively solve any problem. ENS hosting solutions combine performance, security, and flexibility to provide an integrated digital experience.",
+    "overviewText2": "Windows distributor hosting on ENS servers provides a stable and secure environment for efficiently managing client accounts and applications. Servers support ASP.NET, .NET Core applications, and SQL Server databases, with stable performance and excellent response speed for visitors. The service includes advanced control tools for file and account management, and periodic backup system that protects your clients' data and ensures uninterrupted website operation.",
+    "benefitsTitle": "Distributor Hosting Service Features",
+    "benefit1": "Multi-account management",
+    "benefit2": "Scalable server resources",
+    "benefit3": "Advanced performance monitoring",
+    "benefit4": "24/7 continuous technical support",
+    "benefit5": "Custom control panels",
+    "benefit6": "High security and excellent uptime guarantee",
+    "brandingDesign": "Server Performance",
+    "business": "Hosting Management",
+    "text1": "Linux distributor hosting from ENS provides you with a stable and secure environment to efficiently manage client accounts and websites, with full support for PHP, Laravel, WordPress, and also Node.js and Next.js applications. Servers are equipped to deliver excellent loading speed and fast visitor response, with advanced control panel for easily and flexibly managing accounts, files, and databases. Periodic backup system protects your clients' data and ensures uninterrupted website operation, while free SSL certificates provide complete information and transaction protection. Technical support team is available 24/7 to provide quick solutions to any problem, with easy resource upgrade possibility to keep up with client growth and increased hosted websites. ENS distributor hosting solutions combine security, performance, and reliability to deliver ideal experience for efficiently managing websites.",
+    "text2": "Windows distributor hosting from ENS provides you with a stable and secure environment to efficiently manage client accounts and applications, with full support for ASP.NET, .NET Core applications, and SQL Server databases. Servers are equipped to deliver stable performance and excellent visitor response speed, with advanced control tools for easily and effectively managing files, accounts, and settings. Periodic backup system protects your clients' data and ensures uninterrupted website operation, while free SSL certificates provide complete information and transaction protection. Technical support team is available 24/7 to provide quick solutions to any problem, with easy resource upgrade possibility to keep up with client growth and increased hosted websites. ENS distributor hosting solutions combine security, performance, and reliability to deliver ideal experience for efficiently managing websites and applications."
+  },
+  "ServiceDetails_EmailServices": {
+    "mainTitle": "Professional Email Services for Your Company",
+    "mainImageAlt": "Email Services Image",
+    "thumbAlt1": "Email Service Image 1",
+    "thumbAlt2": "Email Service Image 2",
+    "creative": "Custom Domains",
+    "branding": "Email Identity",
+    "analytics": "Sending Reports",
+    "audience": "Companies and Organizations",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "We provide you with secure, reliable, and customized email services for business needs. You can have email addresses bearing your domain name to increase credibility and professionalism.",
+    "overviewText2": "Thanks to advanced spam protection, large storage capacity, and full synchronization across all devices, your business communications will always remain organized and effective.",
+    "benefitsTitle": "Our Email Services Features",
+    "benefit1": "Secure and reliable email hosting",
+    "benefit2": "Professional email addresses bearing your company domain",
+    "benefit3": "Advanced spam and virus protection",
+    "benefit4": "Synchronization across all devices",
+    "benefit5": "24/7 continuous technical support",
+    "benefit6": "Detailed sending and usage reports",
+    "brandingDesign": "Email Management",
+    "business": "Communication Efficiency",
+    "text1": "Email hosting is a service that enables individuals and companies to send and receive emails using their own domain, such as info@yourcompany.com, instead of relying on public email addresses like Gmail or Yahoo. This service provides a higher level of professionalism and credibility when dealing with clients and partners, and helps enhance digital brand identity. Email hosting usually includes multiple features such as large storage capacity for incoming and outgoing mail, and ability to access email from any device whether via web or email applications, in addition to advanced options such as spam filtering, virus and malware protection, and security protocol support such as SSL and TLS to ensure message encryption during transmission. Some hosting services also enable group mail management, calendars and appointments, facilitating collaboration between work teams and increasing company productivity. Choosing a reliable hosting provider ensures service stability, fast delivery, and available technical support to solve any technical problems, making it an essential tool for any entity seeking to maintain professional communication efficiently and securely.",
+    "text2": "We ensure your team stays connected and productive through reliable, easy-to-manage, and scalable email systems."
+  },
+  "ServiceDetails_Hosting": {
+    "mainTitle": "Powerful and Secure Website Hosting Solutions Suitable for All Project Types",
+    "mainImageAlt": "Hosting Service Image",
+    "thumbAlt1": "Hosting Service Image 1",
+    "thumbAlt2": "Hosting Service Image 2",
+    "creative": "Website Hosting",
+    "branding": "Server Management",
+    "analytics": "Uptime Monitoring",
+    "audience": "Stable Servers",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "Linux Server Hosting\nFrom ENS suitable for PHP, Laravel, and WordPress websites, and also supports Node.js and Next.js applications with high performance and excellent stability. A strong and flexible option for most modern websites and web applications.",
+    "overviewText2": "Windows Server Hosting\nFrom ENS ideal for ASP.NET and .NET Core applications, with full support for SQL Server databases and stable, secure performance. A reliable solution for projects relying on Microsoft technologies.",
+    "benefitsTitle": "Hosting Service Features",
+    "benefit1": "Fast and reliable hosting",
+    "benefit2": "Scalable server resources",
+    "benefit3": "Secure environment with backups",
+    "benefit4": "24/7 continuous technical support",
+    "benefit5": "Easy-to-use control panels",
+    "benefit6": "Performance and SEO optimized",
+    "brandingDesign": "Server Performance",
+    "business": "Hosting Solutions",
+    "text1": "Linux hosting from ENS provides your websites with a stable and secure environment that operates efficiently, with full support for PHP, Laravel, WordPress, and also Node.js and Next.js applications. Servers are designed to deliver excellent loading speed and fast visitor response, with easy MySQL database and file and website management through advanced control panel. Periodic backup system protects your data and ensures your website's continuity, while free SSL certificates provide complete information and transaction protection. Technical support team is available 24/7 to quickly and effectively solve any problem, and resources can be easily upgraded to keep up with website growth and increased visitors. ENS hosting solutions combine performance, reliability, and security to deliver ideal digital experience for your website on the Internet.",
+    "text2": "Windows hosting from ENS provides your websites and applications with a stable and secure environment with high performance and excellent response speed, with full support for ASP.NET, .NET Core applications, and SQL Server databases. Servers are equipped to deliver fast loading and smooth user experience, with advanced control tools for easily and effectively managing files and settings. Periodic backup system protects your data and ensures uninterrupted website operation, while free SSL certificates provide complete information and transaction protection. Technical support team is available 24/7 to provide quick solutions to any problem, with easy resource upgrade possibility to keep up with website growth and increased visitors. ENS hosting solutions combine security, reliability, and performance to deliver ideal digital experience for your websites on the Internet."
+  },
+  "ServiceDetails_PrivateServers": {
+    "mainTitle": "Secure and High-Performance Private Servers",
+    "mainImageAlt": "Private Servers Image",
+    "thumbAlt1": "Private Servers Service Image 1",
+    "thumbAlt2": "Private Servers Service Image 2",
+    "creative": "Dedicated Hosting",
+    "branding": "Server Management",
+    "analytics": "Performance Monitoring",
+    "audience": "Companies and Organizations",
+    "overviewTitle": "Service Overview",
+    "overviewText1": "Private Linux servers from ENS give you full control over server resources and running your websites and applications with stable, high performance. Servers support all PHP, Laravel, WordPress applications, as well as Node.js and Next.js, with flexible and effective database and file management capability. The system includes periodic backups to ensure your data protection and website continuity, while free SSL certificates provide complete transaction and sensitive information security. ENS private server solutions integrate high performance, security, and complete control for professional and integrated hosting experience.",
+    "overviewText2": "Private Windows servers from ENS provide a stable and secure environment for complete control over server resources and efficiently running your websites and client applications. Servers support ASP.NET, .NET Core applications, and SQL Server databases, with stable performance and excellent response speed for websites and applications. The service includes advanced control tools for file and account management, and periodic backup system that protects your data and ensures uninterrupted website operation.",
+    "benefitsTitle": "Private Servers Service Features",
+    "benefit1": "Fully dedicated server resources",
+    "benefit2": "Enhanced security and privacy",
+    "benefit3": "Full administrative access",
+    "benefit4": "24/7 continuous technical support",
+    "benefit5": "Optimized for high performance",
+    "benefit6": "Ability to customize server settings",
+    "brandingDesign": "Server Control",
+    "business": "Dedicated Hosting",
+    "text1": "ENS private servers offer you the optimal solution for websites and applications that need independent resources and high performance. With these servers, you get complete control over all server settings, including file and database management and running various applications efficiently and stably. Servers support all Linux applications such as PHP, Laravel, WordPress, and also Node.js and Next.js, in addition to Windows applications such as ASP.NET, .NET Core, and SQL Server databases, making them suitable for all your technical needs. We provide you with periodic backup system that protects your data and ensures uninterrupted website operation, with free SSL certificates to secure transactions and sensitive information. Additionally, our technical support team is characterized by fast specialized response 24/7, to help you solve any problem or provide technical consultations to ensure optimal server performance. All this comes at highly competitive prices suitable for all companies and developers, making ENS private servers the optimal choice for those seeking quality, security, high performance, and reliable support at the lowest possible cost.",
+    "text2": "Our team ensures continuous monitoring and management to maintain server performance at highest efficiency all the time."
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "heading": "Sorry! Page Not Found",
+    "description": "The page you are looking for may have been deleted, renamed, or is temporarily unavailable.",
+    "backHome": "Back to Home",
+    "contactUs": "Contact Us"
+  },
+  "Brand1": {
+    "title": "Clients Rely on Our Services",
+    "loading": "Loading brands...",
+    "noBrands": "No brands available at the moment.",
+    "error": "Error"
+  },
+  "Services1": {
+    "loading": "Loading services...",
+    "error": "Error"
+  },
+  "ServicesDisplay": {
+    "loading": "Loading services...",
+    "error": "Error",
+    "noServices": "No services available",
+    "readMore": "Read More"
+  },
+  "ContactInfo": {
+    "addressTitle": "Our Address",
+    "address": "Ibn Al-Fared with Al-Muahada in front of Al-Madinah Al-Munawwarah stores",
+    "emailTitle": "info@ens.eg",
+    "emailText": "Email us anytime",
+    "phoneTitle": "01553841793",
+    "phoneText": "Contact us anytime",
+    "formTitle": "Ready to Connect with Us",
+    "nameLabel": "Full Name*",
+    "namePlaceholder": "Full Name",
+    "emailLabel": "Email*",
+    "emailPlaceholder": "Email",
+    "messageLabel": "Write Your Message*",
+    "messagePlaceholder": "Write your message",
+    "sendButton": "Send"
+  }
+}
+
